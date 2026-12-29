@@ -519,6 +519,17 @@ html[data-theme="dark"] .tool-btn[aria-pressed="true"]{color:#14201B}
   .rv{opacity:1;transform:none;transition:none}
   .meter-bar i,.track-fill,.track-flag,.month-head .chev{transition:none}
 }
+/* ── 赤い手書きの一言：斜め吹き出し（2026-12-21確定形） ──
+   斜めのまま・しっぽ上向き・口のイメージ無し・全部右肩上がり統一・スマホではみ出さない */
+.hand{display:inline-block!important;position:relative;background:var(--surface);border:1.5px solid currentColor;border-radius:14px;padding:.12em .75em;margin:.45em 0;max-width:calc(100% - 6px);transform:rotate(-1.6deg)!important;line-height:1.65}
+.hand::before{content:"";position:absolute;left:26px;top:-9px;width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:9px solid currentColor}
+.hand::after{content:"";position:absolute;left:27.5px;top:-6.5px;width:0;height:0;border-left:5.5px solid transparent;border-right:5.5px solid transparent;border-bottom:7px solid var(--surface)}
+.letter .hand,.rep .hand,.now .hand,.gaibu .hand,.closing .hand{position:absolute}
+.memo .hand{display:inline-block!important;margin-top:10px}
+@media(max-width:640px){
+  .letter .hand,.rep .hand,.gaibu .hand,.closing .hand{position:relative}
+  .hand{max-width:calc(100vw - 72px)}
+}
 </style>
 </head>
 <body>
@@ -707,8 +718,8 @@ html[data-theme="dark"] .tool-btn[aria-pressed="true"]{color:#14201B}
           走り出す前に、地図を一緒に広げる日です。会社とデジタルマーケティング支援<span class="term">（ネットで集客を手伝う仕事）</span>の説明、目標と経験のヒアリング、案件獲得3ステップ、SEO記事構成<span class="term">（記事の見出しと流れの設計）</span>、収益方法の理解まで進めます。<br>
           <span class="hw">宿題：動画教材2本を理解度60点で一周し、進捗シート<span class="term">（進み具合を書く表）</span>に自分の言葉で書く。1〜2週間で見て、卒業課題<span class="term">（仕上げの課題）</span>へ進むかどうかを判断します。</span>
           <div class="memo">
+            <b>理解度60点で大丈夫です。</b>100点を目指して動画を何周もするより、早く投稿を出して添削を受けた方が、ずっと身につきます。順番が分からなくなったら、このページの<strong>「現在地」</strong>で今いる月を選んでください。そこが戻る場所です。<br>
             <span class="hand">60点で十分。残りは走りながら覚えるもの</span>
-            <b>理解度60点で大丈夫です。</b>100点を目指して動画を何周もするより、早く投稿を出して添削を受けた方が、ずっと身につきます。順番が分からなくなったら、このページの<strong>「現在地」</strong>で今いる月を選んでください。そこが戻る場所です。
           </div></li>
           <li><b>2週目・2回目 ― Threads投稿開始</b><br>
           真っ白な画面とにらめっこし続ける必要はありません。伸びている投稿の型を分析して真似る（TTP）ところから始めます。面談では動画の視聴状況の確認、TTP<span class="term">（伸びた投稿の型を真似ること）</span>、アカウントのコンセプトとプロフィールの作り方、BAN対策<span class="term">（アカウント停止を防ぐ注意点）</span>を扱います。<br>
